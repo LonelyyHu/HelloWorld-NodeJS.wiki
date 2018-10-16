@@ -9,6 +9,7 @@
 ### yarn   
 `brew install yarn --without-node`   
 [CLI 介紹](https://yarnpkg.com/zh-Hans/docs/cli/)
+[migrating-from-npm](https://yarnpkg.com/en/docs/migrating-from-npm)
 
 
 ## 安裝問題
