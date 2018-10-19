@@ -12,6 +12,11 @@
 [migrating-from-npm](https://yarnpkg.com/en/docs/migrating-from-npm)
 
 
+## 推薦套件
+[Lodash](https://lodash.com/)   
+A modern JavaScript utility library delivering modularity, performance & extras.
+
+
 ## 安裝問題
 ### 無法安裝grpc，錯誤內容： "TLSv1_2_method' is deprecated"   
 grpc@1.7.3 on node 10 didn't have support   
