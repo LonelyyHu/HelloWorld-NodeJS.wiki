@@ -8,4 +8,5 @@ https://github.com/nefe/number-precision
 [JavaScript裡的語句用分號結尾是個選項嗎](http://eddychang.me/blog/javascript/97-js-semicolon.html)  
 [JavaScript 浮点数陷阱及解法](https://github.com/camsong/blog/issues/9)  
 [從Promise開始的JavaScript異步生活](https://eyesofkids.gitbooks.io/javascript-start-es6-promise/content/contents/intro.html)  
-[Async Functions](https://developers.google.com/web/fundamentals/primers/async-functions?hl=zh-tw)
+[Async Functions](https://developers.google.com/web/fundamentals/primers/async-functions?hl=zh-tw)  
+[7 tips to handle undefined in JavaScript](https://dmitripavlutin.com/7-tips-to-handle-undefined-in-javascript/)  
