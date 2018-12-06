@@ -1,4 +1,4 @@
-## 必要套件
+## Require
 ### nvm(Node Version Manager)   
 [github link](https://github.com/creationix/nvm)   
 [switch node to nvm with mac homebrew](https://michael-kuehnel.de/node.js/2015/09/08/using-vm-to-switch-node-versions.html)   
