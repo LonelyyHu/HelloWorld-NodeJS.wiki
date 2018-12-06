@@ -1,4 +1,4 @@
-## 推薦Library
+## Library
 https://github.com/nefe/number-precision
 
 
