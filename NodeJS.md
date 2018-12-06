@@ -12,7 +12,7 @@
 [migrating-from-npm](https://yarnpkg.com/en/docs/migrating-from-npm)
 
 
-## 推薦套件
+## Library
 [Lodash](https://lodash.com/)   
 A modern JavaScript utility library delivering modularity, performance & extras.
 
